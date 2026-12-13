@@ -318,6 +318,7 @@ a.app-card:hover .more svg { transform: translateX(4px); }
 .app-card .more.quiet { color: var(--faint); font-weight: 500; }
 .app-card.trigo { --card-tint: #2fb8ff; }
 .app-card.vehicle { --card-tint: #3a7bff; }
+.app-card.mom { --card-tint: #ff4d6d; }
 
 /* ---------- Principles ---------- */
 
